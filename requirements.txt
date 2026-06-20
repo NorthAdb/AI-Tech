@@ -1,0 +1,5 @@
+# 核心依赖：密码学操作（AES-GCM, scrypt, AES Key Wrap）
+cryptography>=49.0.0
+
+# 文件名加密（AES-SIV），来自 Crypto.Cipher 模块
+pycryptodome>=3.23.0
